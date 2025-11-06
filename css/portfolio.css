@@ -1,0 +1,912 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+ html{
+    scroll-behavior: smooth; 
+}
+:root{
+    --min-color: rgb(72, 162, 235);
+    --p-color:#6c6666;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Roboto", sans-serif;
+}
+a{
+    text-decoration: none;
+    color: #1c1e53;
+    transition: color 0.3s ease;
+}
+
+a:hover{
+    color:rgb(72, 162, 235) ;
+}
+
+h5{
+    font-size: 20px;
+}
+
+li{
+    list-style: none;
+}
+
+nav{
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    padding: 0 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+    box-shadow: 0 5px 80px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    box-shadow: 0 12px 20px 0 rgb(0 0 0 / 13%), 0 2px 4px 0 rgb(0 0 0 / 8%)
+}
+
+nav .logo,
+footer .logo{
+    display: flex;
+    align-items: center;
+}
+
+nav .logo a,
+footer .logo a{
+    margin-left: 8px;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+nav .logo img,
+footer .logo img{
+    width: 40px;
+    height: 40px;
+}
+
+nav ul,
+footer .top ul{
+    display: flex;
+    gap: 40px;
+    font-weight: bold;
+    font-size: 20px;
+}
+nav .aa{
+    color: var(--min-color);
+    background-color: transparent;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: 3px solid var(--min-color);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+nav button#menuButton{
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    padding: 7px;
+}
+.main{
+    background-color:#deebee;
+    padding: 90px 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    height: 80vh;
+    position: relative;
+}
+.main .left{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin-left: 100px;
+    position: relative;
+       animation: up-and 3s ease ;
+}
+.main .left h4{
+    font-size: 25px;
+    color: var(--min-color);
+}
+.main .left h3{
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 46px;
+    max-width: 800px;
+}
+.main .left h3 span{
+    color: var(--min-color)
+}
+.main .left p{
+    color:var(--p-color);
+    font-size: 22px;
+    max-width: 600px;
+    line-height: 1.4;
+}
+.main .left button{
+    margin-top: 40px;
+    color: #fff;
+    cursor: pointer;
+    background-color: var(--min-color);
+    padding: 14px 24px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+}
+.main .right img{
+    width: 500px;
+    border-radius: 10%;
+    margin-right: 200px;
+    position: relative;
+    animation: up-and-down 3s ease ;
+     box-shadow: 0 12px 20px 0 rgb(0 0 0 / 30%), 0 2px 4px 0 rgb(0 0 0 / 30%);
+}
+ .go-down{
+    color: rgb(72, 162, 235);
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition:.6s;
+    margin-bottom: 80px;
+} .go-down i{
+animation: bouncing 1.5s  infinite;
+
+}
+@keyframes up-and-down{
+  0% ,50%{
+    right: -800px;
+  }
+  50%{
+    right: 0;
+  }
+}
+@keyframes up-and{
+  0% ,50%{
+    left: -800px;
+  }
+  50%{
+    left: 0;
+  }
+}
+@keyframes bouncing {
+  0%,
+  10%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40%,
+  60% {
+    transform: translateY(-15px);
+  }
+}
+.skills{
+    padding: 110px 85px 0;
+}
+.skills h3{
+    text-align: center;
+    margin-top: 30px;
+   background-image: linear-gradient(to right, #6cebed, var(--min-color));
+   width:200px;
+   margin: auto;
+   color: #f6f6f6;
+   border-radius: 10px;
+   cursor: pointer;
+} 
+.skills h3,
+.about .right h3,
+.portfolio .header h3,
+.feedback h3{
+    font-size: 40px;
+    margin-top: 20px;
+}
+.skills .skill-items{
+    display: flex;
+    margin-top: 70px;
+    gap: 30px;
+}
+.skills .skill-items .item{
+    background-color: #deebee;
+    width: 25%;
+    border-radius: 10px;
+    padding: 32px;
+    border-bottom: 4px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+
+}
+.skills .skill-items .item::after{
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    left: 50%;
+    background-color: var(--min-color);
+    width: 0;
+    height: 4px;
+    border-radius: 4px;
+    transition: .6s;
+}
+.skills .skill-items .item:hover::after{
+  width: 50%;
+  left: 0;
+}
+.skills .skill-items .item::before{
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    right: 50%;
+    background-color: var(--min-color);
+    width: 0;
+    height: 4px;
+    border-radius: 4px;
+    transition: .6s;
+}
+.skills .skill-items .item:hover::before{
+  width: 50%;
+  right: 0;
+
+}
+
+.skills .skill-items .item .icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    width: 46px;
+    height: 46px;
+    border-radius: 10px;
+    margin-bottom: 22px;
+    box-shadow: 0 0 16px rgba(0, 0, 0, 0.1);
+}
+
+.skills .skill-items .item .icon i{
+    font-size: 26px;
+    color:var(--min-color);
+}
+
+.skills .skill-items .item h4,
+.portfolio .portfo-items .item .info h4{
+    font-size: 23px;
+    color: var(--min-color);
+}
+
+.skills .skill-items .item p{
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 22px;
+    color: var(--p-color);
+}
+
+.about{
+    padding: 110px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.about h3{
+    color: var(--min-color);
+}
+
+.about .left img{
+    width: 400px;
+    border-radius: 30px;
+      transition: .6s;
+}
+    .about .left img:hover{
+    box-shadow: 0 12px 20px 0 rgb(0 0 0 / 30%), 0 2px 4px 0 rgb(0 0 0 / 30%);
+    transform: translateY(-60px);
+}
+.about {
+    display: flex;
+    justify-content: space-around;
+}
+.about .right i {
+font-size: 30px;
+}
+.about .right p{
+    color: var(--p-color);
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 30px;
+    max-width: 600px;
+    margin-right: 200px;
+    line-height: 1.4;
+    
+}
+
+.portfolio{
+    background-color: #deebee;
+    padding: 110px 85px;
+}
+
+.portfolio .header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 60px;
+}
+
+.portfolio .header button{
+    background-color: #ff0000;
+    padding: 10px 20px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    gap: 8px;
+    border: none;
+    border-radius: 10px;
+}
+
+.portfolio .header button i{
+    font-size: 26px;
+}
+
+.portfolio .portfo-items{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.portfolio .portfo-items .item{
+    width: 30%;
+    background-color: #fff;
+    border-radius: 10px;
+    border-bottom: 4px solid transparent;
+    cursor: pointer;
+    box-shadow: 0 5px 32px rgba(0, 0, 0, 0.15);
+    /* transition: all 0.3s ease; */
+    transition: .6s;
+}
+
+.portfolio .portfo-items .item.one:hover{
+    border-color: #fb4242;
+      transform: translateY(-30px);
+}
+.portfolio .portfo-items .item.two:hover{
+    border-color: rgb(80, 153, 248);
+      transform: translateY(-30px);
+}
+.portfolio .portfo-items .item:hover{
+    border-color: #5e3bee;
+      transform: translateY(-30px);
+}
+
+.portfolio .portfo-items .item img{
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 10px 10px 20px 20px;
+}
+
+.portfolio .portfo-items .item .info{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px 32px 42px;
+}
+
+.portfolio .portfo-items .item .info p{
+    font-size: 16px;
+    color: var(--p-color);
+}
+
+.portfolio .portfo-items .item .info a{
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    text-decoration-color: #5e3bee;
+}
+
+.portfolio .portfo-items .item .info a i{
+    margin-left: 2px;
+    font-size: 16px;
+}
+
+.feedback{
+    padding: 110px 85px;
+}
+
+.feedback .customers{
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 40px;
+}
+
+.feedback .customers .item{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 4px solid var(--p-color);
+    border-radius: 10px;
+    padding: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.feedback .customers .item .rating{
+    color: #006b6a;
+    font-size: 22px;
+}
+
+.feedback .customers .item:hover{
+    border-color: var(--min-color)
+}
+
+.feedback .customers .item p{
+    line-height: 22px;
+    font-size: 14px;
+}
+
+.feedback .customers .item .user{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feedback .customers .item .user img{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.feedback .customers .item .user h5{
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 3px;
+}
+
+.feedback .customers .item .user p{
+    font-size: 12px;
+}
+/*  */
+.discount {
+  min-height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+padding-bottom: 10px;
+}
+.discount .image {
+  background-image: url(../imgs/discount-background1.jpg);
+  background-size: cover;
+  color: white;
+  flex-basis: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  animation: change-background 10s linear infinite;
+}
+.discount .image::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color:#deebee ;
+  z-index: -1;
+}
+@media (max-width: 991px) {
+  .discount .image {
+    flex-basis: 100%;
+  }
+}
+.discount .form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-basis: 50%;
+}
+@media (max-width: 991px) {
+  .discount .form {
+    flex-basis: 100%;
+  }
+}
+.discount .form .input {
+  display: block;
+  width: 100%;
+  margin-bottom: 25px;
+  padding: 15px;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  background-color: #f9f9f9;
+  caret-color: var(--main-color);
+}
+.discount .form textarea.input {
+  resize: none;
+  height: 200px;
+}
+.discount .form .input:focus {
+  outline: none;
+}
+.discount .form [type="submit"] {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  background-color: var(--main-color);
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border: none;
+  cursor: pointer;
+  transition: var(--main-transition);
+}
+.discount .form [type="submit"]:hover {
+  background-color: var(--main-color-alt);
+}
+.discount .content {
+  text-align: center;
+  padding: 0 20px;
+}
+.discount .content h2 {
+  font-size: 40px;
+  letter-spacing: -2px;
+  color: black;
+}
+.discount .content p {
+  line-height: 1.6;
+  font-size: 18px;
+  max-width: 500px;
+  color: var(--p-color);
+}
+.discount .content img {
+  width: 300px;
+  max-width: 100%;
+}
+/*  */
+
+footer{
+    background-color: #deebee;
+    padding: 85px;
+    display: flex;
+    flex-direction: column; 
+}
+
+footer .top,
+footer .bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .top .social-links{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 27px;
+}
+.social-links .bxl-facebook:hover {
+    transition:.7s;
+    color: #fff;
+    background-color: blue;
+      
+}
+.social-links .bxl-instagram:hover {
+    color: #fff;
+    transition:.7s;
+    background-color:rgb(236, 76, 194);
+  
+}
+.social-links .fa-whatsapp:hover {
+    color: #fff;
+    background-color:rgb(4, 161, 4);
+    transition:.7s;
+}
+.social-links .bxl-linkedin-square:hover {
+    color: #fff;
+    background-color: var(--min-color);
+    transition:.7s;
+}
+footer .separator{
+    width: 100%;
+    height: 1px;
+    background-color: #282938;
+    margin: 30px 0 20px;
+}
+
+footer .bottom p{
+    font-size: 12px;
+}
+
+footer .bottom .links a{
+    font-size: 12px;
+    margin-left: 14px;
+}
+footer span{
+    color: var(--min-color);
+    font-weight: 800;
+    font-size: 15px;
+}
+
+@media screen and (min-width: 1342px) {
+
+    @media (max-width: 768px) {
+  .about,
+  .about h3,
+  .about .a,
+  .about .b,
+  .about .left {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+    @media (max-width: 768px) {
+  .portfolio,
+  .portfolio .one,
+  .portfolio .two,
+  .portfolio .three{
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+}
+@media screen and (max-width: 1200px) {
+    .main .left{
+        margin:0;
+    }
+       @media (max-width: 768px) {
+  .portfolio,
+  .portfolio .one,
+  .portfolio .two,
+  .portfolio .three{
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+
+    nav .aa{
+        display: none;
+    }
+    .main .left h5{
+        font-size: 18px;
+
+    }
+
+    .main .left h3{
+        font-size: 36px;
+    }
+
+    .main .left p{
+        font-size: 18px;
+    }
+
+    .main .right img{
+        width: 380px;
+        margin:0;
+    }
+    .skills{
+        margin-top: 100px;
+    }
+    .skills .skill-items{
+        gap: 10px;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .skills .skill-items .item{
+        width: 49%;
+    }
+
+    .about .left img{
+        width: 370px;
+    }
+    .about .right p{
+       width: 100%;
+    }
+
+    .skills h3,
+    .about .right h3,
+    .portfolio .header h3,
+    .feedback h3{
+        font-size: 32px;
+    }
+
+    .about .right p{
+        font-size: 15px;
+    }
+   .feedback .customers {
+    grid-template-columns: 1fr;
+   }
+    .feedback .customers .item .rating{
+        font-size: 20px;
+    }
+
+    .feedback .customers .item p{
+        font-size: 13px;
+    }
+
+    footer .top ul{
+        gap: 20px;
+    }
+
+}
+
+@media screen and (max-width: 992px) {
+    
+    nav button{
+        display: none;
+    }
+        @media (max-width: 768px) {
+  .about,
+  .about h3,
+  .about .a,
+  .about .b,
+  .about .left {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+    nav ul{
+        gap: 20px;
+    }
+
+    nav ul li a{
+        font-size: 15px;
+    }
+
+    .main{
+        flex-direction: column;
+    }
+
+    .about{
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .portfolio .portfo-items{
+        gap: 22px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .portfolio .portfo-items .item{
+        width: 48%;
+    }
+
+    .feedback .customers{
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .feedback .customers .item{
+        width: 48%;
+    }
+
+    footer .top ul{
+        display: none;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+    
+    nav{
+        justify-content: space-between;
+        padding: 0 42px;
+    }
+        @media (max-width: 768px) {
+  .about,
+  .about h3,
+  .about .a,
+  .about .b,
+  .about .left {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+    nav ul{
+        display: none;
+    }
+
+    nav.open .logo{
+        display: none;
+    }
+
+    nav.open ul{
+        display: flex;
+    }
+
+    nav button#menuButton{
+        display: flex;
+    }
+
+    .main{
+        padding: 42px;
+    }
+    a .go-down i {
+        margin-top: 1000px;
+    }
+    .skills{
+        padding: 85px 42px 0;
+    }
+    .skills h3{
+        margin-top: 250px;
+    }
+    
+
+    .skills .skill-items{
+        gap: 8px;
+           margin-top: 100px;
+    }
+
+    .about{
+        padding: 85px 42px;
+    }
+
+    .portfolio{
+        padding: 60px 42px;
+    }
+
+    .portfolio .portfo-items{
+        gap: 18px;
+    }
+
+    .feedback{
+        padding: 85px 42px;
+    }
+
+    footer{
+        padding: 85px 42px;
+    }
+
+    footer .bottom{
+        flex-direction: column-reverse;
+        gap: 14px;
+    }
+
+}
+
+@media screen and (max-width: 576px) {
+    
+    nav ul li a{
+        font-size: 13px;
+    }
+
+    nav .logo a{
+        font-size: 18px;
+    }
+
+    .main .left h3{
+        font-size: 32px;
+    }
+
+    .main .left p{
+        font-size: 16px;
+    }
+
+    .main .left button{
+        width: 100%;
+    }
+
+    .skills .skill-items .item{
+        width: 100%;
+    }
+
+    .portfolio .header button{
+        font-size: 12px;
+        padding: 8px 14px;
+    }
+
+    .portfolio .portfo-items .item{
+        width: 80%;
+    }
+
+    .feedback .customers .item{
+        width: 100%;
+    }
+
+}
